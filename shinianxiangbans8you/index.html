@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十年相伴s8有你论坛_老玩家交流社区_十年老站</title>
+<meta name="description" content="十年相伴s8有你论坛官网，汇聚十年老玩家的交流社区，提供话题讨论、经验分享、活动日历与在线答疑，欢迎新老朋友常回来看看。">
+<meta name="keywords" content="十年相伴s8有你论坛,老玩家社区,十年老站,论坛交流">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#123c4d;
+  --brand-soft:#e3f1f5;
+  --accent:#e8833a;
+  --ink:#1b2a30;
+  --muted:#5c7078;
+  --bg:#f6fafb;
+  --line:#d6e3e8;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(0.95rem,0.9rem + 0.25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,251,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:clamp(1rem,0.9rem + 0.6vw,1.25rem);font-weight:800;color:var(--brand-deep);letter-spacing:.5px}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.9rem;cursor:pointer
+}
+.nav-links{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{font-weight:600;font-size:.95rem;color:var(--brand-deep);padding:.2rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus{color:var(--accent);border-bottom-color:var(--accent);text-decoration:none}
+
+.hero{
+  background:linear-gradient(140deg,var(--brand-deep),var(--brand) 62%,#2f8ba8);
+  color:#eaf6fa;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(232,131,58,.35),transparent 62%);border-radius:50%;
+}
+.hero-inner{padding:clamp(2.4rem,6vw,4.6rem) 0;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.7rem);line-height:1.35;margin:0 0 1rem;font-weight:800}
+.hero p{max-width:56ch;font-size:clamp(0.98rem,0.9rem + 0.35vw,1.1rem);margin:0 0 1.5rem}
+.tag-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.7rem}
+.tag{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);padding:.32rem .8rem;border-radius:999px;font-size:.85rem}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;
+  border:0;cursor:pointer;font-size:.95rem;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,131,58,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,131,58,.42)}
+.btn-ghost{background:transparent;color:#eaf6fa;border:1.5px solid rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+section{padding:clamp(2.2rem,4.5vw,3.4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem);margin:0 0 .6rem;color:var(--brand-deep);line-height:1.35}
+.sec-head p{margin:0;color:var(--muted)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:.4rem}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,60,77,.12);border-color:#b9d5dd}
+.card figure{margin:0;background:var(--brand-soft)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand-deep);line-height:1.45}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+.meta{display:flex;gap:.7rem;font-size:.8rem;color:#7d919a;flex-wrap:wrap}
+.pill{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.12rem .62rem;font-size:.78rem;font-weight:600}
+
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input{
+  flex:1 1 240px;min-width:0;padding:.65rem .95rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.95rem;background:#fff;color:var(--ink)
+}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{border-color:var(--brand)}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border-left:4px solid var(--accent);border-radius:10px;
+  padding:.9rem 1.1rem;box-shadow:0 2px 10px rgba(18,60,77,.05)
+}
+.timeline b{color:var(--brand-deep);display:block;margin-bottom:.2rem}
+
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem}
+.faq summary{cursor:pointer;padding:.85rem 1rem;font-weight:700;color:var(--brand-deep);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq .faq-body{padding:0 1rem 1rem;color:var(--muted);font-size:.94rem}
+
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.quote p{margin:0 0 .7rem;color:var(--ink)}
+.quote footer{font-size:.84rem;color:var(--muted)}
+
+.action-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.7rem}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.36rem .85rem;
+  font-size:.84rem;cursor:pointer;color:var(--brand-deep);transition:all .18s ease
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.is-liked{background:#fdeee3;border-color:var(--accent);color:#b45c14}
+.mini-btn.is-saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+.join-band{
+  background:linear-gradient(130deg,#123c4d,#1f6f8b);color:#eaf6fa;
+  border-radius:var(--radius);padding:clamp(1.6rem,3.6vw,2.6rem);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center
+}
+.join-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,1.05rem + 0.9vw,1.8rem);line-height:1.4}
+.join-band p{margin:0 0 1rem;color:#cbe4ec}
+.form-inline{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-inline input{
+  flex:1 1 180px;min-width:0;padding:.7rem 1rem;border-radius:999px;border:0;font-size:.95rem
+}
+
+footer.site-footer{background:#0f2c38;color:#c4dce4;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#b8d7e1}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#96b7c2;display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,60,77,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s ease, transform .25s ease
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#123c4d;color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:70
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.4rem 5vw 1rem;box-shadow:0 12px 24px rgba(18,60,77,.12)
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .join-band{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .card-grid{grid-template-columns:1fr}
+  .hero-inner{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo">十年相伴<span>s8有你</span>论坛</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于社区</a></li>
+        <li><a href="#topics">话题广场</a></li>
+        <li><a href="#history">十年足迹</a></li>
+        <li><a href="#voices">老友心声</a></li>
+        <li><a href="#events">活动日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="about">
+    <div class="wrap hero-inner">
+      <h1>十年相伴s8有你论坛，一起走过的老地方</h1>
+      <p>十年相伴s8有你论坛是面向老玩家的长期交流社区。我们把论坛的日常讨论、经验整理、活动召集与答疑互助，沉淀成今天这一片安静而热闹的园地。有人在这里第一次认识同好，也有人十年后仍然每天回来看一眼。</p>
+      <div class="tag-row">
+        <span class="tag">十年老站</span>
+        <span class="tag">玩家自述</span>
+        <span class="tag">经验互助</span>
+        <span class="tag">线下聚会</span>
+        <span class="tag">长期归档</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#topics">进入话题广场</a>
+        <a class="btn btn-ghost" href="#join">申请加入</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">COMMUNITY</span>
+        <h2>一个老社区，靠什么走到今天</h2>
+        <p>论坛的价值不在界面有多花哨，而在每一次提问都有人回，每一段经历都有人记得。我们把这句话做成了十年的日常。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>10</strong><span>年持续运营时间</span></div>
+        <div class="stat"><strong>32,000+</strong><span>累计注册成员</span></div>
+        <div class="stat"><strong>86万</strong><span>归档主题总量</span></div>
+        <div class="stat"><strong>4,700+</strong><span>年度活跃发言者</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">TOPICS</span>
+        <h2>话题广场：把零散的讨论整理成可读的内容</h2>
+        <p>十年相伴s8有你论坛的话题广场按主题分类，从新手入门到深度复盘，从装备配置到团队协作，每个方向都有对应的版块与常驻整理人。你可以用下方输入框或标签快速筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索话题</label>
+        <input id="searchInput" type="search" placeholder="搜索话题关键词，例如：新手、团队、复盘">
+        <button class="chip is-active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="入门">入门</button>
+        <button class="chip" data-tag="进阶">进阶</button>
+        <button class="chip" data-tag="团队">团队</button>
+        <button class="chip" data-tag="复盘">复盘</button>
+      </div>
+
+      <div class="card-grid" id="topicGrid">
+        <article class="card" data-tag="入门">
+          <figure><img src="https://images.unsplash.com/photo-1518655048521-f130df041f66?auto=format&fit=crop&w=800&q=60" alt="十年相伴s8有你论坛新手入门话题讨论区桌面场景" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">入门</span>
+            <h3>第一周该弄懂什么：新手入门路线图</h3>
+            <p>把最容易走弯路的环节提前讲清楚，是十年相伴s8有你论坛一直被称道的传统。这份路线图由三位整理人共同维护，至今已更新十一次。</p>
+            <div class="meta"><span>整理人：阿澈</span><span>更新于 2026-11</span></div>
+            <div class="action-row">
+              <button class="mini-btn like" data-count="128">赞 128</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="进阶">
+          <figure><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=60" alt="十年相伴s8有你论坛进阶技巧分享的笔记本与键盘特写" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">进阶</span>
+            <h3>从会用到用好：老玩家的十二条实用习惯</h3>
+            <p>大量细节来自长期复盘。比起一次性的攻略，这些习惯更耐用，也更适合带到新的年度、新的环境里去。</p>
+            <div class="meta"><span>整理人：竹子</span><span>更新于 2026-10</span></div>
+            <div class="action-row">
+              <button class="mini-btn like" data-count="96">赞 96</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="团队">
+          <figure><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="十年相伴s8有你论坛团队成员围桌讨论的场景" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">团队</span>
+            <h3>固定队怎么搭才稳定：沟通先于分工</h3>
+            <p>稳定的团队往往不是水平最高的那一支，而是最愿意把话说清楚的一支。本文整理了十七支长期团队的经验。</p>
+            <div class="meta"><span>整理人：老白</span><span>更新于 2026-09</span></div>
+            <div class="action-row">
+              <button class="mini-btn like" data-count="154">赞 154</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="复盘">
+          <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="十年相伴s8有你论坛复盘会议中记录数据的白板" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">复盘</span>
+            <h3>月度复盘怎么写：四个字段足够</h3>
+            <p>把过程拆成结论、原因、代价、下一步，复盘就不再流于形式。这是社区里流传最广的一份模板。</p>
+            <div class="meta"><span>整理人：苗苗</span><span>更新于 2026-08</span></div>
+            <div class="action-row">
+              <button class="mini-btn like" data-count="112">赞 112</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="入门 团队">
+          <figure><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=60" alt="十年相伴s8有你论坛线下小聚时成员交谈的画面" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">入门 · 团队</span>
+            <h3>新人如何融入旧团体：七条不必写在规则里的礼貌</h3>
+            <p>老场子有自己的节奏，理解节奏比急着表现更重要。这七条建议来自三十多位新成员的回访反馈。</p>
+            <div class="meta"><span>整理人：阿澈</span><span>更新于 2026-07</span></div>
+            <div class="action-row">
+              <button class="mini-btn like" data-count="87">赞 87</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="进阶 复盘">
+          <figure><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=60" alt="十年相伴s8有你论坛成员在灯下翻看旧笔记与资料" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">进阶 · 复盘</span>
+            <h3>十年资料如何归档：一个社区的记忆方法</h3>
+            <p>主题会被埋没，好的内容需要被重新组织。十年相伴s8有你论坛把归档当作产品来做，这份说明记录了我们全部的做法。</p>
+            <div class="meta"><span>整理人：竹子</span><span>更新于 2026-06</span></div>
+            <div class="action-row">
+              <button class="mini-btn like" data-count="73">赞 73</button>
+              <button class="mini-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--muted);margin-top:1.2rem">没有找到匹配的话题，试着换一个关键词，或点击「全部」查看所有内容。</p>
+    </div>
+  </section>
+
+  <section id="history">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">HISTORY</span>
+        <h2>十年足迹：从一个小小的版面开始</h2>
+        <p>十年相伴s8有你论坛的成长并不戏剧化，更多是无数个平常日的累积。下列节点来自社区日志的公开整理。</p>
+      </div>
+      <ul class="timeline">
+        <li><b>2016 年 · 起点</b>几个常在一起交流的伙伴建起第一个版面，最初的规则只有一条：不许嘲笑任何人的提问。</li>
+        <li><b>2018 年 · 整理制</b>设立内容整理人，把散落的讨论汇编成可读的长文，论坛第一次有了可以翻阅的资料层。</li>
+        <li><b>2020 年 · 线上互助</b>跨地域的成员增多，社区开始用语音与文字并行的方式做答疑，全年答疑帖超过两千条。</li>
+        <li><b>2022 年 · 归档升级</b>旧主题完成第一次系统迁移，八年内容统一检索，十年相伴s8有你论坛的历史脉络由此清晰起来。</li>
+        <li><b>2024 年 · 线下小聚</b>多座城市陆续举办公益性质的小型见面会，从线上称呼走到线下打招呼，成为许多成员难忘的片段。</li>
+        <li><b>2026 年 · 仍在继续</b>社区进入第十年，成员构成更加多元，新的版块与新的整理人仍在陆续加入，日常的问候从未中断。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">VOICES</span>
+        <h2>老友心声：他们为什么还留在这里</h2>
+        <p>这些话来自成员自发写下的回顾，我们只做少量文字整理。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“一开始只是来看攻略，后来发现这里的人会认真回你一个很笨的问题。十年过去，我的收藏夹里还是那些旧帖。”</p>
+          <footer>—— 成员「南岸」· 加入七年</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“我在十年相伴s8有你论坛认识了现在的固定伙伴。很多事说不清为什么，就是彼此信得过。”</p>
+          <footer>—— 成员「青石」· 加入五年</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“论坛最打动我的是它从不催人。你离开两年回来，还有人在，还会有人说一句，好久不见。”</p>
+          <footer>—— 成员「小满」· 加入九年</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CALENDAR</span>
+        <h2>活动日历：把见面安排进日常</h2>
+        <p>活动以自愿参加为原则，全部在论坛内提前公示，报名与变更信息同步更新。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=60" alt="十年相伴s8有你论坛年度分享会会场灯光与人群" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">年度</span>
+            <h3>年度分享会｜十二月中旬</h3>
+            <p>由整理人团队与成员代表共同完成，内容包括十年回顾、主题分享与开放提问。线上线下同步进行。</p>
+            <div class="meta"><span>线上直播</span><span>十二月中旬</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=60" alt="十年相伴s8有你论坛城市小聚活动现场的圆桌与饮品" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">城市</span>
+            <h3>城市小聚｜每月一场</h3>
+            <p>规模限制在二十人以内，以轻松交流为主，不设主题压力。报名链接在活动版块提前两周开放。</p>
+            <div class="meta"><span>多地轮换</span><span>每月一场</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=60" alt="十年相伴s8有你论坛答疑时间讲师在讲解要点" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="pill">答疑</span>
+            <h3>老玩家答疑时间｜每周三晚</h3>
+            <p>聚焦具体问题，现场回答，之后由志愿者整理为文字归档。十年相伴s8有你论坛的答疑传统延续至今。</p>
+            <div class="meta"><span>每周三 20:00</span><span>文字+语音</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答</h2>
+        <p>如果你第一次来到十年相伴s8有你论坛，下面几条或许能解答大部分疑问。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>社区成员需要付费吗？</summary>
+          <div class="faq-body">不需要。十年相伴s8有你论坛以兴趣与互助为出发点，讨论、浏览与参与公开活动均不收取费用。</div>
+        </details>
+        <details>
+          <summary>发帖有什么需要注意的地方？</summary>
+          <div class="faq-body">请尽量描述清楚问题背景，尊重他人观点。社区不设门槛式的措辞要求，但长期坚持一点：不嘲笑任何人的提问。</div>
+        </details>
+        <details>
+          <summary>旧帖还能查到吗？</summary>
+          <div class="faq-body">可以。历史内容已完成统一归档，可通过关键词检索到早年主题与整理稿，这也是社区最看重的资料层。</div>
+        </details>
+        <details>
+          <summary>如何成为整理人或志愿者？</summary>
+          <div class="faq-body">在加入页面提交申请后，会安排一段熟悉过程并邀请参与一次小型整理任务，双方确认合适后再正式加入。</div>
+        </details>
+        <details>
+          <summary>参与活动有地域限制吗？</summary>
+          <div class="faq-body">线上活动不设地域限制；城市小聚按各城市报名人数分批组织，具体以活动公告为准。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="join-band">
+        <div>
+          <h2>加入十年相伴s8有你论坛</h2>
+          <p>留下你的常用联系方式，我们会把入群须知与新版块介绍发给你。十年很长，欢迎你从今天开始参与更多。</p>
+          <div class="form-inline">
+            <label for="joinInput" style="position:absolute;left:-9999px">联系方式</label>
+            <input id="joinInput" type="email" placeholder="输入邮箱，接收入群须知">
+            <button class="btn btn-primary" id="joinBtn">提交申请</button>
+          </div>
+        </div>
+        <div>
+          <p style="margin:0 0 .6rem"><strong>社区守则三条</strong></p>
+          <p style="margin:0 0 .4rem">一、认真回答问题，不敷衍嘲讽。</p>
+          <p style="margin:0 0 .4rem">二、尊重不同节奏，不催促不比较。</p>
+          <p style="margin:0">三、注明来源，让内容可以被长期引用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>十年相伴s8有你论坛</h3>
+        <p style="margin:0;color:#a9c8d3;font-size:.9rem">一个持续十年的老玩家交流社区，不喧哗，不催促，欢迎随时回来看看。</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul>
+          <li><a href="#about">关于社区</a></li>
+          <li><a href="#topics">话题广场</a></li>
+          <li><a href="#history">十年足迹</a></li>
+          <li><a href="#events">活动日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">申请加入</a></li>
+          <li><a href="#voices">老友心声</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#join">提交反馈</a></li>
+          <li><a href="#topics">内容纠错</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 十年相伴s8有你论坛 · 保留所有权利</span>
+      <span>十年老站，与老友同行</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=900){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var noResult=document.getElementById('noResult');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tag')||'';
+      var text=(card.textContent||'').toLowerCase();
+      var tagOk=activeTag==='全部'||tags.indexOf(activeTag)>-1;
+      var qOk=q===''||text.indexOf(q)>-1;
+      var ok=tagOk&&qOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active')});
+      chip.classList.add('is-active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  cards.forEach(function(card){
+    var likeBtn=card.querySelector('.like');
+    if(likeBtn){
+      likeBtn.addEventListener('click',function(){
+        var base=parseInt(likeBtn.getAttribute('data-count'),10);
+        var liked=likeBtn.classList.toggle('is-liked');
+        likeBtn.textContent=(liked?'赞 '+(base+1):'赞 '+base);
+        likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      });
+    }
+    var saveBtn=card.querySelector('.save');
+    if(saveBtn){
+      saveBtn.addEventListener('click',function(){
+        var saved=saveBtn.classList.toggle('is-saved');
+        saveBtn.textContent=saved?'已收藏':'收藏';
+        showToast(saved?'已收藏这个话题':'已取消收藏');
+      });
+    }
+  });
+
+  var joinBtn=document.getElementById('joinBtn');
+  var joinInput=document.getElementById('joinInput');
+  joinBtn.addEventListener('click',function(){
+    var v=joinInput.value.trim();
+    if(!v||v.indexOf('@')<1){
+      showToast('请填写有效的邮箱地址');
+      joinInput.focus();
+      return;
+    }
+    showToast('申请已提交，请留意邮箱通知');
+    joinInput.value='';
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.pageYOffset>360){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+  window.showToast=showToast;
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"十年相伴s8有你论坛",
+  "alternateName":"十年相伴s8有你论坛官网",
+  "url":"https://www.s8forum.example/",
+  "description":"十年相伴s8有你论坛是一个持续运营十年的老玩家交流社区，提供话题讨论、经验整理、活动日历与在线答疑。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.s8forum.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"十年相伴s8有你论坛",
+    "foundingDate":"2016"
+  }
+}
+</script>
+</body>
+</html>
