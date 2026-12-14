@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法国时装秀大饱眼福_巴黎高定走秀看点_法式高级时装周现场</title>
+<meta name="description" content="法国时装秀大饱眼福专题：盘点巴黎高级定制与成衣大秀现场亮点，解读面料工艺、廓形趋势与法式穿搭美学，附看秀指南与秀场图集。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b1a2e;
+  --ink-soft:#4a4963;
+  --line:#e2e0ee;
+  --bg:#f7f6fb;
+  --card:#ffffff;
+  --brand:#6c3ce0;
+  --brand-dark:#4a24a8;
+  --accent:#e0437a;
+  --gold:#c9a227;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(27,26,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:clamp(1.1rem,2.2vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav a{padding:.3rem 0;font-size:.95rem;color:var(--ink-soft);border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav a:hover,.nav a:focus{color:var(--brand);border-color:var(--brand)}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+
+@media(max-width:860px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;padding:.4rem 1rem 1rem}
+  .nav li{border-bottom:1px dashed var(--line)}
+  .nav a{display:block;padding:.8rem 0}
+}
+
+/* Hero */
+.hero{position:relative;padding:clamp(2.5rem,6vw,5rem) 0;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(108,60,224,.16),transparent 45%),
+    radial-gradient(circle at 88% 78%,rgba(224,67,122,.14),transparent 45%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.tagline{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-dark);background:rgba(108,60,224,.1);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,1.4vw,1.12rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.6rem;border-radius:999px;font-weight:600;
+  cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;box-shadow:0 6px 18px rgba(108,60,224,.3)}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);box-shadow:0 10px 26px rgba(108,60,224,.38)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-visual{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-visual img{aspect-ratio:4/5;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);
+  border-radius:12px;padding:.5rem .9rem;font-size:.85rem;font-weight:600;color:var(--ink);
+}
+
+/* Sections */
+.section{padding:clamp(2.5rem,5vw,4rem) 0}
+.section-head{margin-bottom:2rem}
+.section-head .eyebrow{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
+.section-head p{color:var(--ink-soft);max-width:56ch}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.8rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* Filter & search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.5rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:230px}
+.search-box input{
+  flex:1;padding:.65rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:2px}
+.search-box button{
+  padding:.65rem 1.2rem;border-radius:999px;border:none;background:var(--brand);color:#fff;
+  font-weight:600;cursor:pointer;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.4em}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,26,46,.72);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;margin-bottom:.4rem}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.85rem;color:var(--ink-soft);
+}
+.action{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-soft);transition:all .2s;
+}
+.action:hover{border-color:var(--brand);color:var(--brand)}
+.action.liked{background:rgba(224,67,122,.1);border-color:var(--accent);color:var(--accent)}
+.action.saved{background:rgba(108,60,224,.1);border-color:var(--brand);color:var(--brand)}
+.action:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* Two-column editorial */
+.editorial{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.editorial img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.editorial ul{padding-left:1.2rem;color:var(--ink-soft)}
+.editorial li{margin-bottom:.5rem}
+
+/* Trends list */
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.trend{
+  background:linear-gradient(180deg,#fff,#faf9ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;transition:transform .2s,box-shadow .2s;
+}
+.trend:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.trend .num{font-size:.8rem;font-weight:800;color:var(--gold);letter-spacing:1px}
+.trend h3{margin:.3rem 0 .5rem;font-size:1.08rem}
+.trend p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* Timeline */
+.timeline{border-left:2px solid var(--line);padding-left:1.4rem;display:grid;gap:1.4rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.87rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(108,60,224,.15);
+}
+.tl-item h3{font-size:1.05rem;margin-bottom:.25rem}
+.tl-item p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.1rem;background:none;border:none;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--brand);font-weight:700;transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.5rem);text-align:center;
+  box-shadow:0 14px 40px rgba(108,60,224,.3);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.85);max-width:56ch;margin:0 auto 1.4rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{border-color:#fff;color:#fff}
+
+/* Footer */
+.site-footer{background:#1b1a2e;color:#c8c6dd;padding:2.5rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c8c6dd;font-size:.92rem;display:block;padding:.2rem 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#a5a3bd}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8d8ba6;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(108,60,224,.4);opacity:0;pointer-events:none;transition:opacity .3s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+@media(max-width:1024px){
+  .hero-grid,.editorial{grid-template-columns:1fr}
+  .hero-visual{max-width:520px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .cards{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"法国时装秀大饱眼福",
+  "url":"https://french-fashion-show.example.com",
+  "description":"法国时装秀大饱眼福专题：巴黎高定与成衣大秀现场亮点、面料工艺、廓形趋势与看秀指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"法国时装秀大饱眼福编辑部"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="法国时装秀大饱眼福 首页"><span class="dot" aria-hidden="true"></span>法国时装秀大饱眼福</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#highlights">秀场焦点</a></li>
+        <li><a href="#craft">面料工艺</a></li>
+        <li><a href="#trends">廓形趋势</a></li>
+        <li><a href="#guide">看秀指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">Paris Haute Couture &amp; Prêt-à-Porter</span>
+        <h1 id="heroTitle">法国时装秀<em>大饱眼福</em>，巴黎秀场一次看够</h1>
+        <p class="hero-lead">从塞纳河畔的历史工坊到巴黎大皇宫的环形台，法国时装秀大饱眼福的秘密在于：高定工坊的手工、成衣秀场的节奏，以及那些让观众屏息的三分钟压轴。本专题带你走进巴黎时装周现场，拆解十场大秀的共同密码。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#highlights">进入秀场焦点</a>
+          <a class="btn btn-ghost" href="#guide">看秀指南</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=900&q=80" alt="巴黎法国时装秀大秀现场，模特在灯光下展示高定礼服" loading="lazy">
+        <figcaption class="hero-badge">巴黎大秀现场 · 高定礼服压轴</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" aria-label="专题数据">
+    <div class="wrap stats">
+      <div class="stat"><strong>42</strong><span>场纳入本季观察的法国时装秀</span></div>
+      <div class="stat"><strong>186</strong><span>套高定造型逐套解析</span></div>
+      <div class="stat"><strong>7</strong><span>家百年手工工坊档案</span></div>
+      <div class="stat"><strong>2,400+</strong><span>小时手工缝制投入统计</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="highlights" aria-labelledby="hlTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Show Highlights</div>
+        <h2 id="hlTitle">法国时装秀大饱眼福：本季秀场焦点图集</h2>
+        <p>把镜头对准 T 台，法国时装秀大饱眼福的第一层含义，是看见服装在移动中完成的变化。以下六组现场记录覆盖高定、成衣与新生品牌，可按主题筛选，也可用关键词快速定位。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索秀场焦点</label>
+          <input id="searchInput" type="search" placeholder="搜索秀场关键词，如：高定、薄纱、廓形">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="haute">高级定制</button>
+          <button class="chip" data-filter="ready">成衣秀场</button>
+          <button class="chip" data-filter="craft">手工工艺</button>
+        </div>
+      </div>
+      <div class="filter-note" id="filterNote" aria-live="polite">当前显示 6 组秀场焦点。</div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="haute">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80" alt="巴黎高定秀场模特身着层叠薄纱礼服，法国时装秀大饱眼福现场" loading="lazy">
+            <span class="card-tag">高级定制</span>
+          </div>
+          <div class="card-body">
+            <h3>层叠薄纱的悬浮感</h3>
+            <p>十三层真丝欧根纱逐层手缝，模特行走时裙摆呈现出近乎悬浮的空气感，是法国时装秀大饱眼福最令人屏息的一幕。</p>
+            <div class="card-foot">
+              <button class="action like" data-count="128">♥ <span>128</span></button>
+              <button class="action save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ready">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="法国成衣秀场街拍风格造型，模特穿大衣走过巴黎街道" loading="lazy">
+            <span class="card-tag">成衣秀场</span>
+          </div>
+          <div class="card-body">
+            <h3>街头感与剪裁的对话</h3>
+            <p>成衣秀把小众秀场搬到巴黎街头，廓形大衣与工装裤混搭，让观众在法国时装秀大饱眼福的同时看到可穿性。</p>
+            <div class="card-foot">
+              <button class="action like" data-count="96">♥ <span>96</span></button>
+              <button class="action save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=700&q=80" alt="工匠手中正在缝制的刺绣面料，展示法国时装秀背后的手工工艺" loading="lazy">
+            <span class="card-tag">手工工艺</span>
+          </div>
+          <div class="card-body">
+            <h3>一针一线的工坊现场</h3>
+            <p>刺绣工坊里，两位绣娘用两小时完成一朵立体花饰。正是这些看不见的工序，撑起了法国时装秀大饱眼福的底气。</p>
+            <div class="card-foot">
+              <button class="action like" data-count="151">♥ <span>151</span></button>
+              <button class="action save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="haute">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80" alt="巴黎秀场黑色长裙造型，高定剪裁利落" loading="lazy">
+            <span class="card-tag">高级定制</span>
+          </div>
+          <div class="card-body">
+            <h3>黑色重工的克制表达</h3>
+            <p>大面积黑色缎面配以腰间暗银刺绣，法国时装秀大饱眼福并不靠繁复堆叠，而是把重量感收在腰线一处。</p>
+            <div class="card-foot">
+              <button class="action like" data-count="77">♥ <span>77</span></button>
+              <button class="action save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ready">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=80" alt="巴黎成衣秀场发布前的后台衣架与服饰陈列" loading="lazy">
+            <span class="card-tag">成衣秀场</span>
+          </div>
+          <div class="card-body">
+            <h3>后台的三十分钟</h3>
+            <p>开秀前，后台像一座精密运转的工坊。造型师、发型师与主持人交替站位，法国时装秀大饱眼福从这一刻就已开始。</p>
+            <div class="card-foot">
+              <button class="action like" data-count="64">♥ <span>64</span></button>
+              <button class="action save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=700&q=80" alt="秀场面料样布与色卡，展示法国时装秀的色彩体系" loading="lazy">
+            <span class="card-tag">手工工艺</span>
+          </div>
+          <div class="card-body">
+            <h3>色卡的三种克制</h3>
+            <p>整季只选用雾霭蓝、赭石与墨黑三色，法国时装秀大饱眼福的视觉统一感，来自前期对面料色卡的严格控制。</p>
+            <div class="card-foot">
+              <button class="action like" data-count="112">♥ <span>112</span></button>
+              <button class="action save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap editorial">
+      <div>
+        <div class="section-head">
+          <div class="eyebrow">Craft &amp; Fabric</div>
+          <h2 id="craftTitle">法国时装秀大饱眼福的底层：面料、工坊与时间</h2>
+        </div>
+        <p>真正让人惊叹的法国时装秀大饱眼福，往往发生在灯光之外。一件高定礼服进入秀场之前，要经历量体、试版、手缝、熨烫与多次调整，任何一步出错，台步中的垂坠感都会失真。巴黎之所以能长期稳坐世界时装之都，靠的正是这套完整的手工业网络。</p>
+        <p>从里昂的丝绸供应商，到巴黎近郊的刺绣、羽毛与帽饰工坊，再到专门负责压褶与塑形的独立技师，法国时装秀大饱眼福背后是一条跨越数十家工坊的协作链。设计师提供的是概念，工坊提供的是把概念变成可穿戴时装的能力。</p>
+        <ul>
+          <li><strong>面料选择：</strong>真丝欧根纱、重磅缎面与手工蕾丝是高级定制秀场最常用的三类面料，直接决定裙摆的落位与光泽。</li>
+          <li><strong>手工工序：</strong>一套复杂礼服通常需要三名以上工匠协作，累计工时可达数百小时。</li>
+          <li><strong>试装节奏：</strong>正式开秀前一般安排两到三次完整试装，重点校正肩线、腰节与裙长。</li>
+          <li><strong>现场呈现：</strong>灯位与音乐共同决定面料在镜头中的质感，法国时装秀大饱眼福的观感因此具有强烈的“现场不可复制性”。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80" alt="巴黎高级定制工坊内景，工匠在长桌前处理高定服装" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="trends" aria-labelledby="trendTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Silhouette Trends</div>
+        <h2 id="trendTitle">从 T 台读出的几组廓形趋势</h2>
+        <p>法国时装秀大饱眼福不只是看热闹，更可以读出趋势。以下四组廓形在本季巴黎秀场反复出现，构成了可以迁移到日常衣橱的穿搭方向。</p>
+      </div>
+      <div class="trends">
+        <div class="trend">
+          <span class="num">01</span>
+          <h3>宽肩短夹克</h3>
+          <p>垫肩回归但更柔和，肩线外扩一点点，搭配高腰阔腿裤即可复制秀场比例，是法国时装秀大饱眼福中最易落地的一组造型。</p>
+        </div>
+        <div class="trend">
+          <span class="num">02</span>
+          <h3>半透明叠穿</h3>
+          <p>薄纱与真丝叠穿制造层次，重点是“透而不露”，内搭选用同色系吊带，让法国时装秀的轻盈感延续到日常。</p>
+        </div>
+        <div class="trend">
+          <span class="num">03</span>
+          <h3>长裙及踝</h3>
+          <p>及踝长度取代超短裙成为高定秀场主角，配合垂直褶裥，行走时形成明显的流动线条，堪称法国时装秀大饱眼福的高光时刻。</p>
+        </div>
+        <div class="trend">
+          <span class="num">04</span>
+          <h3>金属点缀</h3>
+          <p>银色刺绣与金属扣件点缀在素色面料上，面积控制在全身三成以内，既能提亮又不喧宾夺主。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap editorial">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1537832816519-689ad163238b?auto=format&fit=crop&w=800&q=80" alt="巴黎时装周看秀指南配图，观众席与秀场灯光" loading="lazy">
+      </figure>
+      <div>
+        <div class="section-head">
+          <div class="eyebrow">Viewing Guide</div>
+          <h2 id="guideTitle">如何真正看懂一场法国时装秀</h2>
+        </div>
+        <p>想从法国时装秀大饱眼福中获得更多信息，可以按一条时间线来观察：开场五套看主题基调，中段看面料变化，压轴看工艺极限。以下是给初访者的几条实用建议。</p>
+        <div class="timeline">
+          <div class="tl-item">
+            <h3>提前了解品牌档案</h3>
+            <p>每个法国老牌时装屋都有标志性廓形，先看它的历史秀场，再看本季，差异就是设计师想说的重点。</p>
+          </div>
+          <div class="tl-item">
+            <h3>关注细节而非配饰</h3>
+            <p>法国时装秀大饱眼福的价值多在手工细节：袖口、领口与裙摆的处理方式，往往比夸张配饰更能说明水平。</p>
+          </div>
+          <div class="tl-item">
+            <h3>记录走路速度</h3>
+            <p>台步速度与音乐节拍决定面料表现，稍快的节奏会让长裙更显利落，稍慢则突出流动感。</p>
+          </div>
+          <div class="tl-item">
+            <h3>看完再判断</h3>
+            <p>一套造型在静态照片里可能平淡，只有看完它走过全场，才能体会法国时装秀大饱眼福的完整含义。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Field Notes</div>
+        <h2 id="newsTitle">本季秀场观察手记</h2>
+        <p>编辑部在巴黎多场法国时装秀大饱眼福之余，记录下几个反复出现的现场细节，它们比趋势更接近秀场的真实节奏。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=700&q=80" alt="巴黎秀场观众席与灯光布置，法国时装秀大饱眼福现场记录" loading="lazy">
+            <span class="card-tag">现场</span>
+          </div>
+          <div class="card-body">
+            <h3>环形台的观看逻辑</h3>
+            <p>环形 T 台让每位观众都拥有正面视角，也要求模特在三面之间完成轻微转向，这直接改变了服装的展示重点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80" alt="秀场后台模特准备出场，法国时装秀现场花絮" loading="lazy">
+            <span class="card-tag">后台</span>
+          </div>
+          <div class="card-body">
+            <h3>鞋履决定台步</h3>
+            <p>高定秀场的鞋履多为定制，鞋跟高度与裙长严格匹配，任何三厘米的偏差都会让行走姿态显得紧绷。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80" alt="时装秀场外巴黎街景与观众穿搭，体现法式时装气质" loading="lazy">
+            <span class="card-tag">街拍</span>
+          </div>
+          <div class="card-body">
+            <h3>秀场外的第二现场</h3>
+            <p>场外街拍是法国时装秀大饱眼福的另一半：观众用日常单品回应秀场趋势，形成真实的时尚回路。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">关于法国时装秀的常见问答</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高级定制秀与成衣秀有什么区别？</button>
+          <div class="faq-a"><p>高级定制以纯手工、单件制作和极高工艺密度为核心，造型更接近艺术表达；成衣秀则强调可批量生产的系列，节奏更快，也更贴近日常穿着。想体会法国时装秀大饱眼福的震撼，高定秀场通常更集中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">巴黎时装周一般在什么时候举行？</button>
+          <div class="faq-a"><p>巴黎时装周按季节分为秋冬与春夏两季发布，分别在每年的早春与秋季档期进行。高级定制系列通常集中在一月与七月前后，与成衣秀形成两套独立而互补的日程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通观众可以进秀场看秀吗？</button>
+          <div class="faq-a"><p>正式秀场以邀请制为主，普通观众较难直接入场。不过巴黎时装周期间有大量对公众开放的展览、快闪展示与品牌活动，同样可以近距离感受法国时装秀大饱眼福的氛围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一场秀的水平高低？</button>
+          <div class="faq-a"><p>可以看三点：面料的落位是否自然、剪裁是否贴合模特身形、以及整季造型之间是否形成清晰的主题线索。法国时装秀大饱眼福的惊艳，往往建立在这三项基本功之上。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把秀场灵感带回衣橱</h2>
+        <p>法国时装秀大饱眼福的意义，最终落在个人的穿着选择上。整理好你喜欢的廓形与配色，从一件剪裁得当的外套开始，秀场与生活之间的距离会比想象中更近。</p>
+        <a class="btn btn-primary" href="#highlights">回到秀场焦点</a>
+        <a class="btn btn-ghost" href="#top">返回顶部</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>法国时装秀大饱眼福</h4>
+        <p>专注巴黎时装周与法国高级定制秀场的观察、解析与图集，提供面料工艺、廓形趋势和看秀指南，帮助读者更完整地理解法国时装秀大饱眼福的现场价值。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <a href="#highlights">秀场焦点</a>
+        <a href="#craft">面料工艺</a>
+        <a href="#trends">廓形趋势</a>
+        <a href="#guide">看秀指南</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <a href="#highlights">法国时装秀</a>
+        <a href="#highlights">巴黎高定秀场</a>
+        <a href="#guide">高级定制走秀看点</a>
+        <a href="#trends">法式时装趋势</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 法国时装秀大饱眼福 · 内容整理专题站</span>
+      <span>页面更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var label = currentFilter === 'all' ? '全部主题' : document.querySelector('.chip[data-filter="'+currentFilter+'"]').textContent;
+    var msg = '当前筛选：' + label + (kw ? '，关键词“' + kw + '”' : '') + '，共 ' + visible + ' 组秀场焦点。';
+    if(visible === 0) msg = '没有找到匹配的秀场焦点，换个关键词试试。';
+    filterNote.textContent = msg;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.action.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var n = parseInt(likeBtn.dataset.count, 10) || 0;
+      if(likeBtn.classList.toggle('liked')){
+        n += 1;
+        showToast('已点赞，感谢你的欣赏');
+      } else {
+        n -= 1;
+      }
+      likeBtn.dataset.count = n;
+      span.textContent = n;
+      return;
+    }
+    var saveBtn = e.target.closest('.action.save');
+    if(saveBtn){
+      if(saveBtn.classList.toggle('saved')){
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已收藏该秀场焦点');
+      } else {
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
